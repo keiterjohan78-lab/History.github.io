@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Invitación Especial</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <script src="goku.js"></script>
+</head>
+<body>
+
+  <audio id="music" src="navidad.mp3"></audio>
+
+  <div class="overlay">
+    <div class="card">
+
+      <h1>🎄 Invitación Especial 🎄</h1>
+      <p>
+        Bajo la luz de la luna del Misumi  
+        quiero regalarte una Navidad inolvidable, Farinely 💕
+      </p>
+
+      <div class="buttons">
+        <button class="accept" onclick="aceptar()">Aceptar 💖</button>
+        <button class="reject" onclick="rechazar()">Rechazar 😢</button>
+      </div>
+
+      <div id="respuesta"></div>
+    </div>
+  </div>
+
+  
+  <button onclick="abrirModal()"></button>
+
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <h2>✨ Detalles de la cita ✨</h2>
+      <p><strong>📍 Lugar:</strong> Bajo la luna del Misumi</p>
+      <p><strong>📅 Fecha:</strong> 25 de diciembre</p>
+      <p><strong>⏰ Hora:</strong> 10:00 PM</p>
+      <p><strong> Vestimenta:</strong>Pijama de Navidad</p>
+
+      <button onclick="cerrarModal()">Cerrar 💕</button>
+  </div>
+
+  <script>
+    function abrirModal() {
+      document.getElementById("modal").style.display = "flex";
+    }
+
+    function cerrarModal() {
+      document.getElementById("modal").style.display = "none";
+      
+    }
+  </script>
+
+        <img src="assets/img/ChatGPT Image 17 dic 2025, 23_16_56.png" alt="Bajo la luna del Misumi" class="card-image" >
+
+
+  
+</body>
+</html>
